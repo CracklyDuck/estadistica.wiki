@@ -20,3 +20,8 @@ Se generó un analisis estadístico de los datos. A manera de evitar un sesgo é
 Se podría llegar a conclusiones clasistas, asumiendo que los autos más caros son mejores, o que los autos más baratos son peores. Esto podría llevar a que se discrimine a las personas que tienen autos más baratos, o que se les cobre más por un seguro, por ejemplo.
 
 De igual manera, se podría llegar a conclusiones sexistas, asumiendo que ciertos tipos de autos corresponden a ciertos géneros. Igualmente, asumiendo que ciertos grupos tienen cierto tipo de auto.
+
+
+Referencias:
+
+Reglamento General de Protección de Datos. (2023, August 4). In Wikipedia. https://es.wikipedia.org/wiki/Reglamento_General_de_Protecci%C3%B3n_de_Datos
