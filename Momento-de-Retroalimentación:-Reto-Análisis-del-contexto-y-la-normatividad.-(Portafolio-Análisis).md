@@ -25,3 +25,4 @@ De igual manera, se podría llegar a conclusiones sexistas, asumiendo que cierto
 Referencias:
 
 Reglamento General de Protección de Datos. (2023, August 4). In Wikipedia. https://es.wikipedia.org/wiki/Reglamento_General_de_Protecci%C3%B3n_de_Datos
+Schlimmer,Jeffrey. (1987). Automobile. UCI Machine Learning Repository. https://doi.org/10.24432/C5B01C.
